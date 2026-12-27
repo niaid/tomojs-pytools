@@ -16,7 +16,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "SimpleITK ~= 2.5.7",
+    "SimpleITK ~= 2.6.0",
     "click>=7.1",
     "numpy>=1.21",
     "zarr~=2.0",
